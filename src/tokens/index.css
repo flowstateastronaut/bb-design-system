@@ -11,9 +11,9 @@
 }
 
 body {
-  font-family: var(--font-family-base);
+  font-family: var(--font-body);
   font-size: var(--font-size-md);
-  line-height: var(--line-height-base);
+  line-height: var(--line-height-normal);
   background-color: var(--color-surface-base);
   color: var(--color-text-primary);
 }

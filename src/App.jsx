@@ -1,6 +1,7 @@
 import { useState } from "react";
 import "./tokens/index.css";
 import Button from "./components/Button/Button";
+import Typography from "./components/Typography/Typography";
 
 const colorTokens = [
   { name: "surface-base",    label: "Surface / Base",    var: "--color-surface-base" },
@@ -63,7 +64,7 @@ export default function App() {
               fontSize: "var(--font-size-sm)",
               fontWeight: "var(--font-weight-medium)",
               cursor: "pointer",
-              fontFamily: "var(--font-family-base)",
+              fontFamily: "var(--font-body)",
             }}
           >
             {theme === "dark" ? "Light mode" : "Dark mode"}
@@ -76,13 +77,52 @@ export default function App() {
       </header>
 
       <section style={{ marginBottom: "var(--space-16)" }}>
+        <SectionHeading>Typography</SectionHeading>
+
+        {[
+          { variant: "display",  text: "The geometry of space defines the structure of thought" },
+          { variant: "h1",       text: "The geometry of space defines the structure of thought" },
+          { variant: "h2",       text: "The geometry of space defines the structure of thought" },
+          { variant: "h3",       text: "The geometry of space defines the structure of thought" },
+          { variant: "h4",       text: "The geometry of space defines the structure of thought" },
+          { variant: "body-lg",  text: "Type gives form to thought and rhythm to silence." },
+          { variant: "body",     text: "Type gives form to thought and rhythm to silence." },
+          { variant: "body-sm",  text: "Type gives form to thought and rhythm to silence." },
+          { variant: "caption",  text: "Type gives form to thought and rhythm to silence." },
+          { variant: "label",    text: "Type gives form to thought and rhythm to silence." },
+          { variant: "mono",     text: "Type gives form to thought and rhythm to silence." },
+        ].map(({ variant, text }) => (
+          <div
+            key={variant}
+            style={{
+              borderBottom: "1px solid var(--color-border-subtle)",
+              paddingBottom: "var(--space-6)",
+              marginBottom: "var(--space-6)",
+            }}
+          >
+            <p
+              style={{
+                fontFamily: "var(--font-mono)",
+                fontSize: "var(--font-size-xs)",
+                color: "var(--color-text-muted)",
+                marginBottom: "var(--space-2)",
+              }}
+            >
+              {variant}
+            </p>
+            <Typography variant={variant}>{text}</Typography>
+          </div>
+        ))}
+      </section>
+
+      <section style={{ marginBottom: "var(--space-16)" }}>
         <SectionHeading>Buttons</SectionHeading>
 
         {["primary", "secondary", "ghost", "destructive"].map((variant) => (
           <div key={variant} style={{ marginBottom: "var(--space-8)" }}>
             <p
               style={{
-                fontFamily: "var(--font-family-mono)",
+                fontFamily: "var(--font-mono)",
                 fontSize: "var(--font-size-xs)",
                 color: "var(--color-text-muted)",
                 marginBottom: "var(--space-3)",
@@ -169,7 +209,7 @@ function ColorSwatch({ token }) {
         </div>
         <div
           style={{
-            fontFamily: "var(--font-family-mono)",
+            fontFamily: "var(--font-mono)",
             fontSize: "var(--font-size-xs)",
             color: "var(--color-text-muted)",
           }}
