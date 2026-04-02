@@ -1,0 +1,25 @@
+:root {
+  --color-surface-base: #1C1C22;
+  --color-surface-raised: #26262E;
+  --color-surface-overlay: #32323C;
+  --color-action-default: #7268D8;
+  --color-spatial-default: #18B5A0;
+  --color-accent-default: #E8651E;
+  --color-error-default: #C42B2B;
+  --color-text-primary: #E8E8F0;
+  --color-text-muted: #9898A8;
+  --color-border-subtle: #4A4A56;
+}
+
+[data-theme="light"] {
+  --color-surface-base: #F2F2F5;
+  --color-surface-raised: #FFFFFF;
+  --color-surface-overlay: #E8E8EE;
+  --color-action-default: #5448C8;
+  --color-spatial-default: #0F8A7A;
+  --color-accent-default: #C84A0A;
+  --color-error-default: #A32D2D;
+  --color-text-primary: #1C1C22;
+  --color-text-muted: #4A4A56;
+  --color-border-subtle: #C8C8D4;
+}
