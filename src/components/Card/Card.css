@@ -1,0 +1,36 @@
+.card {
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-sizing: border-box;
+}
+
+/* --- Default --- */
+
+.card--default {
+  background: linear-gradient(145deg, var(--color-surface-raised), var(--color-surface-overlay));
+  border: var(--border-thin) solid var(--color-border-subtle);
+}
+
+/* --- Interactive --- */
+
+.card--interactive {
+  background: linear-gradient(145deg, var(--color-surface-raised), var(--color-surface-overlay));
+  border: var(--border-thin) solid var(--color-border-subtle);
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+
+.card--interactive:hover {
+  border-color: color-mix(in srgb, var(--color-action-default) 40%, transparent);
+  background: linear-gradient(145deg, var(--color-surface-overlay), color-mix(in srgb, var(--color-surface-overlay) 60%, var(--color-action-default)));
+  transform: translateY(-2px);
+}
+
+/* --- Featured --- */
+
+.card--featured {
+  background: linear-gradient(145deg, var(--color-surface-raised), var(--color-surface-overlay));
+  border: var(--border-default) solid color-mix(in srgb, var(--color-action-default) 60%, transparent);
+  box-shadow: 0 0 24px color-mix(in srgb, var(--color-action-default) 8%, transparent);
+  padding: var(--space-8);
+}
